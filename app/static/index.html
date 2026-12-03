@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><meta name="theme-color" content="#101224"><title>NFTPLAY</title><link rel="stylesheet" href="/static/style.css"><script src="https://telegram.org/js/telegram-web-app.js"></script></head>
+<body><div class="app">
+<header class="top"><div class="brand"><span class="gem">◆</span><div><b>NFTPLAY</b><small>ИГРАЙ · СОБИРАЙ · РАЗВИВАЙСЯ</small></div></div><div class="balance"><small>ТВОЙ БАЛАНС</small><strong>🪙 <span id="points">—</span></strong></div></header>
+<section class="hero"><div class="hero-copy"><span class="eyebrow">ТВОЯ ЦИФРОВАЯ ВСЕЛЕННАЯ</span><h1>Собирай.<br><em>Прокачивай.</em></h1><p>Получай очки, открывай предметы и пополняй свою коллекцию.</p><button class="primary" id="daily">Ежедневный бонус +50</button></div><div class="orb">💎</div></section>
+<nav class="tabs"><button class="tab active" data-tab="games">Игры</button><button class="tab" data-tab="collection">Коллекция</button><button class="tab" data-tab="tasks">Задания</button></nav>
+<main>
+<section id="games" class="panel"><div class="section-title"><div><small>ВЫБИРАЙ РЕЖИМ</small><h2>Игровая зона</h2></div><span class="tag">БЕЗ СТАВОК</span></div><div class="cards">
+<article class="game-card upgrade"><div class="card-icon">⚡</div><h3>Апгрейд</h3><p>Добавляй предметы в свою коллекцию за игровые очки.</p><button class="secondary" data-upgrade="crystal">Получить кристалл · 30 🪙</button></article>
+<article class="game-card storm"><div class="card-icon">🌌</div><h3>Космический шторм</h3><p>Собирай достижения и исследуй цифровую вселенную.</p><span class="coming">СКОРО БОЛЬШЕ РЕЖИМОВ</span></article></div></section>
+<section id="collection" class="panel hidden"><div class="section-title"><div><small>ТВОИ НАХОДКИ</small><h2>Коллекция</h2></div></div><div id="inventory" class="inventory"></div><p class="hint">Предметы внутриигровые, не являются блокчейн-NFT и не предназначены для продажи или передачи.</p></section>
+<section id="tasks" class="panel hidden"><div class="section-title"><div><small>ПОЛУЧАЙ ОЧКИ</small><h2>Задания</h2></div></div><div class="task"><div><b>Добро пожаловать</b><small>Знакомство с NFTPLAY · +25 🪙</small></div><button data-task="welcome">Забрать</button></div><div class="task"><div><b>Собери первый предмет</b><small>Награда за коллекционирование · +40 🪙</small></div><button data-task="collection">Забрать</button></div></section>
+</main><footer>NFTPLAY · Игровые очки не имеют денежной стоимости</footer><div id="toast" class="toast"></div></div><script src="/static/app.js"></script></body></html>
