@@ -80,10 +80,16 @@ async def start(message: Message):
     else:
         await message.answer("NFTPLAY готов. Добавь PUBLIC_URL в .env после размещения приложения на HTTPS.")
 
+
 @asynccontextmanager
 async def lifespan(app):
     await init_db()
-    yield
+    await start_bot()
+    try:
+        yield
+    finally:
+        await stop_bot()
+
 
 app = FastAPI(title="NFTPLAY", lifespan=lifespan)
 app.mount("/static", StaticFiles(directory=BASE/"static"), name="static")
